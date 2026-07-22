@@ -1,0 +1,13 @@
+{
+  "id": "RB-2026-1042",
+  "items": [
+    {
+      "name": "Ginger Soba Bowl",
+      "quantity": 1,
+      "priceCents": 1395
+    }
+  ],
+  "serviceCents": 112,
+  "totalCents": 1507,
+  "handoff": "Westlake curb pod"
+}
