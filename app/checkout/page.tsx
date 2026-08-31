@@ -6,7 +6,7 @@ export default function CheckoutPage() {
   return (
     <section className="card">
       <h1>Checkout</h1>
-      <p className="muted">Select a meal and choose where we should send order updates.</p>
+      <p className="muted">Select a medication or care item and choose where we should send order updates.</p>
       <form action="/api/checkout" method="post">
         <input name="email" placeholder="you@company.com" required type="email" />
         <select name="sku" defaultValue={items[0]?.slug}>

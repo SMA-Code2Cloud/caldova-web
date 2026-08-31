@@ -19,12 +19,12 @@ export default async function MenuItemPage({ params }: { params: { slug: string 
         <strong>{formatMoney(item.priceCents)}</strong>
       </div>
       <section style={{ marginTop: 32 }}>
-        <h2>Guest notes</h2>
+        <h2>Patient notes</h2>
         <ReviewList reviews={reviews} />
         <form action="/api/reviews" method="post" style={{ marginTop: 24 }}>
           <input name="itemSlug" type="hidden" value={item.slug} />
           <input name="name" placeholder="Your name" />
-          <textarea name="body" placeholder="What should neighbors know about this meal?" required rows={4} />
+          <textarea name="body" placeholder="What should patients know about this product?" required rows={4} />
           <button type="submit">Share note</button>
         </form>
       </section>

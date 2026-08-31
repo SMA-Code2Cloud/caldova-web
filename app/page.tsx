@@ -9,8 +9,8 @@ export default function HomePage() {
     <>
       <Hero />
       <section style={{ marginTop: 48 }}>
-        <h2>Built for lunch windows that disappear fast</h2>
-        <p className="muted">Choose a meal, pick a curbside bot, and get live handoff updates from kitchen to sidewalk.</p>
+        <h2>Built for time-sensitive prescription fulfillment</h2>
+        <p className="muted">Choose a medication or care item, pick a curbside bot, and get live updates from the pharmacy fulfillment queue to the patient.</p>
         <MenuGrid items={items} />
       </section>
     </>
